@@ -1,0 +1,51 @@
+# ================================
+# Global ignores (OS + Editors)
+# ================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ================================
+# Node / React Frontend
+# ================================
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env.test
+
+# React build output
+frontend/build/
+frontend/dist/
+
+# ================================
+# Python / FastAPI Backend
+# ================================
+backend/__pycache__/
+backend/.env
+backend/venv/
+backend/.venv/
+backend/*.pyc
+backend/*.pyo
+
+# ================================
+# Logs
+# ================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# SocketIO cache (optional)
+# ================================
+*.pid
+
+# ================================
+# Misc
+# ================================
+*.pem
+.cache/
+coverage/
